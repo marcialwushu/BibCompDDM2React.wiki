@@ -108,7 +108,8 @@ ARTIGO ORIGINAL :
 [MEDIUM - REACT NATIVE](https://medium.com/we-talk-it/react-native-what-it-is-and-how-it-works-e2182d008f5e)
 
 
-
+LEITURA ADICIONAL: 
+[TABLELESS - REACT NATIVE](https://tableless.com.br/o-que-voce-deve-saber-sobre-funcionamento-react-native/)
 
 
 
