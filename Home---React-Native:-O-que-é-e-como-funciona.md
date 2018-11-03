@@ -68,3 +68,47 @@ Entre esses dois segmentos está a chamada ponte, que é o núcleo do React Nati
 
 *Serializável* Os dois threads nunca compartilham ou operam com os mesmos dados. Em vez disso, eles trocam mensagens serializadas.
 
+![A arquitetura nativa do React](https://cdn-images-1.medium.com/max/800/1*o-lYhSfOzgl9regzTpLc5g.jpeg)
+
+## Como é o processo de desenvolvimento?
+
+Agora entendemos os fundamentos da arquitetura do React Native. Seria interessante verificar como é o processo de desenvolvimento.
+
+Primeiro, abrimos nosso projeto usando nosso editor favorito. Digamos que tenhamos um componente chamado Greeting, que exibe apenas um texto que diz "Olá!"
+
+![Um componente React Native muito simples](https://cdn-images-1.medium.com/max/800/1*9M52wRirJnNNR_kKEt0QTg.jpeg)
+
+Para iniciar o aplicativo iOS, precisamos executar a react-native run-iospartir da linha de comando. Isso iniciará o aplicativo em um simulador ou em um dispositivo real, se tivermos um conectado ao computador. O resultado será assim:
+
+![](https://cdn-images-1.medium.com/max/800/1*aI43-h-4Q7RApHo9doBH2A.jpeg)
+
+Se mudarmos de ideia e quisermos que nosso aplicativo diga "Hello!" Em vez de "Hi!", Poderemos abrir nosso editor e alterar o texto. Então, no simulador, podemos pressionar ```Command + R```, como fazemos ao recarregar uma página da web. A mudança será imediatamente visível! Em vez de esperar por um processo de criação que pode demorar um minuto, temos feedback instantâneo. Isso torna o desenvolvimento bastante rápido.
+
+![Recarregamento instantâneo, como trabalhar em um aplicativo da web](https://cdn-images-1.medium.com/max/800/1*cPVgkURqQ5EhI9FnddPqYg.gif)
+
+Para iniciar o nosso aplicativo para Android, precisamos executá-lo ```react-native run-android```. Para isso, podemos reutilizar completamente nosso ```Greeting``` componente. Isso ocorre porque o componente não contém nenhum código específico da plataforma. O React Native irá garantir que ele forneça um Android em ```TextView``` vez de um iOS ```UIView```. Esse potencial de reutilização de código é um dos lados mais fortes dessa tecnologia.
+
+![Nosso aplicativo para Android, que utiliza o mesmo componente "Saudação"](https://cdn-images-1.medium.com/max/800/1*Wy6gjKC90IHmkCJtdL-5iA.jpeg)
+
+Mas para mim, a característica mais interessante é a maneira como podemos depurar nosso aplicativo. No menu do desenvolvedor do dispositivo, podemos escolher "Depurar JS remotamente". Isso iniciará o Google Chrome e executará o JavaScript no navegador em vez de executá-lo no dispositivo. O React Native irá configurar uma conexão de soquete da web entre o dispositivo e o navegador. Isso nos permitirá usar o poderoso console do desenvolvedor do Chrome. Com ele, a depuração é fácil, especialmente se você estiver vindo de um plano de desenvolvimento web.
+
+![Depurando um aplicativo Reagt Native com o console do desenvolvedor do Chrome](https://cdn-images-1.medium.com/max/800/1*cIZsEw59SseQlCpZkRJt9Q.jpeg)
+
+É isso! Se você quiser dar uma olhada mais de perto no React Native, eu recomendaria as seguintes apresentações:
+
+- [Aprenda uma vez, escreva em qualquer lugar: Introdução à React Native - Aaron Greenwald](https://www.youtube.com/watch?v=LIeqUPvh8qY)
+- [React Native : sob o capô - Alexander Kotliarskyi](https://www.youtube.com/watch?v=hDviGU-57lU)
+- [React Visão Geral da Arquitetura Nativa - Tadeu Zagallo](https://www.youtube.com/watch?v=Ah2qNbI40vE)
+- [Sob o capô de React Native - Martin Konicek](https://www.youtube.com/watch?v=8N4f4h6SThc)
+- [Um Mergulho Profundo em React Native - Christopher Chedeau](https://www.youtube.com/watch?v=7rDsRXj9-cU)
+
+---
+
+ORIGINAL ARTIGO:
+[MEIDUM - REACT NATIVE](https://medium.com/we-talk-it/react-native-what-it-is-and-how-it-works-e2182d008f5e)
+
+
+
+
+
+
