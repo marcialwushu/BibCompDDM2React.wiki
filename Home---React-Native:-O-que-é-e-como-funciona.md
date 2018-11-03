@@ -12,7 +12,7 @@ React é uma biblioteca JavaScript para criar interfaces com o usuário. Um conc
 
 Para exibir este componente usando o React, nosso código deve ser algo como isto:
 
-```
+```jsx
 render () { 
   return <WriteComment />; 
 }
@@ -21,7 +21,7 @@ render () {
 
 Os componentes no React são compostos e reutilizáveis. Um componente pode consistir em outros componentes e em primitivos. No caso de um componente da web, exemplos de um primitivo seriam elementos HTML, como ```div``` e ```span```.
 
-```
+```jsx
 
 render () { 
   return ( 
