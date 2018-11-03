@@ -104,8 +104,8 @@ Mas para mim, a característica mais interessante é a maneira como podemos depu
 
 ---
 
-ORIGINAL ARTIGO:
-[MEIDUM - REACT NATIVE](https://medium.com/we-talk-it/react-native-what-it-is-and-how-it-works-e2182d008f5e)
+ARTIGO ORIGINAL :
+[MEDIUM - REACT NATIVE](https://medium.com/we-talk-it/react-native-what-it-is-and-how-it-works-e2182d008f5e)
 
 
 
