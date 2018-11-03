@@ -38,7 +38,7 @@ React é inteligente. Ele detecta quais componentes precisam ser renderizados no
 
 Mas o React não está vinculado ao modelo de objeto de documento (DOM) do navegador. Com o React, também podemos criar outros tipos de interfaces de usuário, como aplicativos para dispositivos móveis.
 
-## O que é Reagir Nativo?
+## O que é React Native ?
 
 O React Native oferece uma maneira de construir aplicativos móveis usando React e JavaScript.
 
