@@ -155,7 +155,7 @@ react-native init NomeDoProjeto
 
 Para configurar o Genymotion siga para a seção "Configurando Genymotion".
 
-### Linux
+# Linux
 
 Para configurar o ambiente Android no Linux, vamos precisar instalar 3 dependências: **Node,JDK e Android Studio**.
 
