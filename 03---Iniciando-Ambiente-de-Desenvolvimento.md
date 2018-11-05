@@ -82,5 +82,39 @@ choco install -y nodejs.install python2 jdk8
 ```
 
 
+Se você tiver o **NodeJS** já instalado em sua máquina, certifique-se que sua versão é superior à 4 e caso esteja com o **JDK** instalado em sua máquina, certifique-se que sua versão é superior à 8.
+
+Agora com as dependências instaladas, vamos instalar o **CLI (Command Line Interface)** do React Native que nos ajudará na criação e teste de novos projetos. Nesse passo você provavelmente deve reiniciar seu terminal para o comando funcionar.
+
+```
+npm install -g react-native-cli
+
+```
+
+Se tudo ocorreu bem até aqui, você conseguirá executar o seguinte comando:
+
+```
+react-native -h
+
+```
+
+Esse comando deve exibir uma **lista de comandos** possíveis para serem executados com o React Native CLI.
+
+## Android Studio
+
+Além do Chocolatey vamos precisar instalar o Android Studio em nossa máquina. Não utilizaremos ele diretamente para programar mas sim para instalar a SDK e todas dependências de desenvolvimento do Android.
+
+Comece instalando o Android Studio através do link: <https://developer.android.com/studio/index.html> e seguindo os passos descritos no arquivo executável.
+
+Se a instalação ocorrer bem, você receberá uma tela como a seguir:
+
+![](https://res.cloudinary.com/marcialwushu/image/upload/v1541444416/FGF/ambiente-react-native-pdf02.jpg)
+
+Agora, nessa tela, clique no botão “Configure” e selecione a opção “SDK Manager”. Nessa tela selecione a opção "**Show Package Details**" no rodapé da janela e instale as dependências mostradas dentro da **versão 6.0 do Android**:
+
+![](https://res.cloudinary.com/marcialwushu/image/upload/v1541444416/FGF/ambiente-react-native-pdf03.jpg)
+
+
+
 
 
