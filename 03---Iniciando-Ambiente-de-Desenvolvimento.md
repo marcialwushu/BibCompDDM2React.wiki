@@ -132,5 +132,143 @@ Agora, no Painel de Controle do Windows, abra o item “Sistema e Segurança” 
 ![](https://res.cloudinary.com/marcialwushu/image/upload/v1541445584/PDF/ambiente-react-native-pdf006.jpg)
 
 
+Agora com a API configurada vamos adicionar duas novas pastas à nossa variável de ambiente PATH para conseguirmos chamar as ferramentas do Android diretamente pelo terminal.
+
+Para isso, na mesma janela de "Variáveis de ambiente" no Windows, clique na variável PATH e então em "Editar". Haverá uma lista de caminhos e você deve adicionar esses dois novos caminhos no fim da lista:
+
+
+```
+%ANDROID_HOME%/platform-tools
+%ANDROID_HOME%/tools
+
+```
+
+Agora que configuramos a SDK do Android será necessário configurar o **emulador do Android**.
+Para emular nossa aplicação vou utilizar uma aplicação chamada **Genymotion** já que o emulador que vem instalado com a SDK do Android é mais lento.
+
+Para criar um projeto em React Native utilize o comando:
+
+```
+react-native init NomeDoProjeto
+
+```
+
+Para configurar o Genymotion siga para a seção "Configurando Genymotion".
+
+### Linux
+
+Para configurar o ambiente Android no Linux, vamos precisar instalar 3 dependências: **Node,JDK e Android Studio**.
+
+Certifique-se que você tenha o cURL instalado executando o seguinte comando no terminal:
+
+```
+sudo apt-get install curl
+
+```
+
+Agora com o cURL instalado, vamos instalar no **NodeJS** utilizando os seguintes comandos:
+
+```
+curl -sL https://deb.nodesource.com/setup_9.x | sudo -E bash -
+sudo apt-get install -y nodejs
+
+```
+
+*Caso você não esteja em distribuições **Debian/Ubuntu**, siga os passos para instalação de acordo com seu sistema:<https://nodejs.org/en/download/package-manager>*
+
+Com o NodeJS instalado, podemos instalar o CLI (Command Line Interface) do React Native:
+
+```
+sudo npm install -g react-native-cli
+
+```
+
+Agora precisamos instalar a **JDK (Java Development Kit)** na versão 8 ou maior com o seguinte comando:
+
+```
+sudo add-apt-repository ppa:openjdk-r/ppa
+sudo apt-get update
+sudo apt-get install openjdk-8-jdk
+
+```
+
+Podemos testar a instalação do JDK com o seguinte comando:
+
+```
+java --version
+
+```
+
+Em grande parte das vezes precisamos instalar algumas bibliotecas da versão 32bits do Linux para conseguir emular nosso projeto e para isso vamos utilizar o seguinte comando:
+
+```
+sudo apt-get install gcc-multilib lib32z1 lib32stdc++6
+
+```
+
+## Android Studio
+
+Para instalar a SDK do Android no Linux vamos utilizar o Android Studio. Não iremos utilizá-lo como editor de código mas apenas para instalação das dependências nativas para emulação do Android. Comece fazendo o download da ferramenta em: <https://developer.android.com/studio/index.html>
+
+Extraia o pacote baixado em uma pasta de sua preferência e pelo terminal rode o seguinte
+comando a partir da pasta extraída:
+
+
+```
+./bin/studio.sh
+
+```
+
+Se a instalação ocorrer bem, você receberá uma tela como a seguir:
+
+![](https://res.cloudinary.com/marcialwushu/image/upload/v1541444416/FGF/ambiente-react-native-pdf02.jpg)
+
+Agora, nessa tela, clique no botão “**Configure**” e selecione a opção “**SDK Manager**”. Nessa tela
+selecione a opção "**Show Package Details**" no rodapé da janela e instale as dependências
+mostradas dentro da versão 6.0 do Android:
+
+![](https://res.cloudinary.com/marcialwushu/image/upload/v1541444416/FGF/ambiente-react-native-pdf03.jpg)
+
+
+Agora na aba "**SDK Tools**" mantenha a opção "**Show Package Details**" selecionada e abrindo o item "**Android SDK Build-Tools**" selecione a opção "23.0.1":
+
+![](https://res.cloudinary.com/marcialwushu/image/upload/v1541444417/FGF/ambiente-react-native-pdf05.jpg)
+
+### Configurando ANDROID_HOME
+
+Agora com isso configurado, copie o endereço presente no topo do SDK Manager com o caminho para a instalação do SDK do Android:
+
+![](https://res.cloudinary.com/marcialwushu/image/upload/v1541444417/FGF/ambiente-react-native-pdf06.jpg)
+
+
+Com esse endereço precisamos configurar algumas variáveis ambiente em nosso sistema, procure pelo primeiro dos seguintes arquivos existentes no seu sistema: ```~/.bash_profile``` , ```~/.profile``` ou ```~/.zshrc``` , e adicione essas três linhas no arquivo (de preferência no início):
+
+```
+export ANDROID_HOME=CAMINHO_DA_SDK
+export PATH=$PATH:$ANDROID_HOME/tools
+export PATH=$PATH:$ANDROID_HOME/platform-tools
+
+```
+
+Adicione o caminho que você copiou do SDK Manager no lugar do texto "CAMINHO_DA_SDK".
+
+Agora que configuramos a SDK do Android será necessário configurar o emulador do Android.
+
+Para emular nossa aplicação vou utilizar uma aplicação chamada Genymotion já que o emulador que vem instalado com a SDK do Android é mais lento.
+
+Para criar um projeto em React Native utilize o comando:
+
+```
+react-native init NomeDoProjeto
+
+```
+
+Para configurar o Genymotion siga para a seção "**Configurando Genymotion**".
+
+
+
+
+
+
 
 
