@@ -129,6 +129,8 @@ Agora que temos nossa SDK instalada com sucesso, precisamos configurar a variáv
 Agora, no Painel de Controle do Windows, abra o item “Sistema e Segurança” ou “Sistema”, clique em “Configurações avançadas do sistema”, selecione “Variáveis de ambiente” e clique no botão “Nova variável de ambiente”, indique o nome da variável como ANDROID_HOME, adicione o caminho copiado do Android Studio como segundo parâmetro e clique em OK.
 
 
+![](https://res.cloudinary.com/marcialwushu/image/upload/v1541445584/PDF/ambiente-react-native-pdf006.jpg)
+
 
 
 
