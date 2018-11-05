@@ -115,6 +115,20 @@ Agora, nessa tela, clique no botão “Configure” e selecione a opção “SDK
 ![](https://res.cloudinary.com/marcialwushu/image/upload/v1541444416/FGF/ambiente-react-native-pdf03.jpg)
 
 
+Agora na aba "SDK Tools" mantenha a opção "Show Package Details" selecionada e abrindo o item "Android SDK Build-Tools" selecione a opção "23.0.1":
+
+
+![](https://res.cloudinary.com/marcialwushu/image/upload/v1541444417/FGF/ambiente-react-native-pdf05.jpg)
+
+### Configurando ANDROID_HOME
+
+Agora que temos nossa SDK instalada com sucesso, precisamos configurar a variável ambiente ANDROID_HOME em nossosistema. Para isso, no SDK Manager do Android Studio, copie o caminho da SDK do Android como na imagem:
+
+![](https://res.cloudinary.com/marcialwushu/image/upload/v1541444417/FGF/ambiente-react-native-pdf08.jpg)
+
+Agora, no Painel de Controle do Windows, abra o item “Sistema e Segurança” ou “Sistema”, clique em “Configurações avançadas do sistema”, selecione “Variáveis de ambiente” e clique no botão “Nova variável de ambiente”, indique o nome da variável como ANDROID_HOME, adicione o caminho copiado do Android Studio como segundo parâmetro e clique em OK.
+
+
 
 
 
